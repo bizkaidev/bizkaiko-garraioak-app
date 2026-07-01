@@ -1,0 +1,13 @@
+{
+	"appId": "eus.bizkaidev.bizkaikogarraioak",
+	"appName": "Bizkaiko Garraioak",
+	"webDir": "www",
+	"server": {
+		"url": "https://bizkaidev.github.io/bizkaiko-garraioak/",
+		"androidScheme": "https",
+		"cleartext": false
+	},
+	"android": {
+		"allowMixedContent": false
+	}
+}

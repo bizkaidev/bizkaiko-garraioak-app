@@ -1,0 +1,16 @@
+{
+  "name": "bizkaiko-garraioak-app",
+  "version": "1.0.0",
+  "description": "App Android de Bizkaiko Garraioak (transporte de Bizkaia en directo)",
+  "scripts": {
+    "sync": "cap sync android",
+    "build:android": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
